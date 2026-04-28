@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto | ZINCAPEL</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">ZINCAPEL</a>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Colores</a>
+                <a href="galeria.html">Galería</a>
+                <a href="index.html#identidad">Identidad</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <section style="margin-top: 110px;">
+        <h1 class="section-title reveal">Cotiza con <span>Nosotros</span></h1>
+        
+        <div class="grid-2">
+            <div class="card reveal">
+                <form action="https://formspree.io/f/xvzvdvde" method="POST">
+                    <input type="text" name="Nombre" placeholder="Nombre o Empresa" required>
+                    <input type="email" name="_replyto" placeholder="Su Correo Electrónico" required>
+                    <textarea name="Mensaje" rows="5" placeholder="Detalle piezas y colores (Ej: 10 llantas en RAL 7016)..." required></textarea>
+                    <input type="hidden" name="_subject" value="Nueva Cotización desde ZINCAPEL.cl">
+                    <button type="submit" class="btn" style="width: 100%;">Enviar Mensaje por Correo</button>
+                </form>
+            </div>
+            
+            <div class="card reveal">
+                <div class="card-tech-id">UBICACIÓN Y REDES</div>
+                <h3>Planta ZINCAPEL La Reina</h3>
+                <p style="margin-bottom: 0.5rem;"><strong>Dirección:</strong> Los Ebanistas 8697, La Reina, Santiago.</p>
+                <p style="margin-bottom: 0.5rem;"><strong>Email:</strong> pintura.zincado.alamos@gmail.com</p>
+                <p style="margin-bottom: 1.5rem;"><strong>WhatsApp:</strong> +56 9 4673 0748</p>
+                <p style="margin-bottom: 1.5rem;"><strong>WhatsApp:</strong> +56 9 9535 3688</p>
+                <div style="margin-bottom: 1.5rem; display: flex; gap: 15px; font-size: 1.5rem;">
+                    <a href="https://wa.me/56946730748" target="_blank" style="color: white; text-decoration: none; transition: 0.3s;"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/pintura_zincado_zp/" target="_blank" style="color: white; text-decoration: none; transition: 0.3s;"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/zincapel.alamos" target="_blank" style="color: white; text-decoration: none; transition: 0.3s;"><i class="fab fa-facebook-f"></i></a>
+                </div>
+
+                <div class="map-container" style="height: 250px; border-radius: 8px; overflow: hidden; border: 2px solid rgba(255,255,255,0.2);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.8335805501!2d-70.5434!3d-33.4542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662cebe7b6d7a4d%3A0x1c1c1c1c1c1c1c1c!2sLos%20Ebanistas%208697%2C%20La%20Reina%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1ses!2scl!4v1649345678901!5m2!1ses!2scl" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer><p>© 2026 ZINCAPEL Industrial - Los Ebanistas 8697, La Reina.</p></footer>
+
+    <a href="https://wa.me/56946730748?text=Hola,%20quisiera%20cotizar%20un%20servicio%20de%20pintura." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>

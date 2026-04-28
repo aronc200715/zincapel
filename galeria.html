@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería | ZINCAPEL</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">ZINCAPEL</a>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Colores</a>
+                <a href="galeria.html">Galería</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <section style="margin-top: 110px;">
+        <h1 class="section-title reveal">Galería <span>ZINCAPEL</span></h1>
+        <p class="reveal" style="margin-bottom: 2rem;">Algunos proyectos que nos representan.</p>
+        
+        <div class="grid-gallery photo-gallery">
+            <div id="gallery-container" style="display: contents;"></div>
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal">×</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <a href="https://wa.me/56946730748?text=Hola,%20quisiera%20cotizar%20un%20servicio%20de%20pintura." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        const container = document.getElementById('gallery-container');
+        const ruta = 'fotos/'; // RUTA ARREGLADA
+        // Array de 25 fotos destacadas seleccionadas
+        const fotosDestacadas = [1, 2, 38, 7, 14, 16, 17, 19, 21, 22, 30, 52, "CIMS", 60, 61, 62, 63, 64, 65, 46, 53, "horno", "cabina", 27, 28];
+
+        fotosDestacadas.forEach(i => {
+            const item = document.createElement('div');
+            item.className = 'gallery-item reveal';
+            let fileName = (i === 1) ? '1jpeg.jpeg' : i + '.jpeg';
+            // Puntero de mouse arreglado para indicar que se puede hacer clic
+            item.innerHTML = `<img src="${ruta}${fileName}" alt="Proyecto Destacado ZINCAPEL ${i}" loading="lazy" style="cursor:pointer;">`;
+            container.appendChild(item);
+        });
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>
